@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>el: портфолио</title>
+    <meta
+      name="description"
+      content="Портфолио el: фронтенд, вёрстка и CSS. Каждый пиксель на своём месте."
+    />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('save-point:theme');
+        if (savedTheme === 'dark' || savedTheme === 'auto') {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch (error) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">перейти к содержимому</a>
+
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="#top" aria-label="el, на главную">el<span class="logo__dot">.</span></a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <a class="nav__link" href="#works">работы</a>
+          <a class="nav__link" href="#approach">подход</a>
+          <a class="nav__link" href="#save">svg</a>
+          <a class="nav__link" href="#contact">контакты</a>
+          <a class="nav__link nav__link--external" href="https://github.com/elyuzik" target="_blank" rel="noreferrer">
+            github
+          </a>
+        </nav>
+
+        <div class="site-header__actions">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Тема: светлая">
+            <span data-theme-label>светлая</span>
+          </button>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+            <span class="visually-hidden">Открыть меню</span>
+            <span class="menu-toggle__line" aria-hidden="true"></span>
+            <span class="menu-toggle__line" aria-hidden="true"></span>
+            <span class="menu-toggle__line" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="mobile-menu__head">
+        <span class="pixel-label">меню</span>
+        <button class="mobile-menu__close" type="button" data-menu-close aria-label="Закрыть меню">×</button>
+      </div>
+      <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+        <a href="#works">работы</a>
+        <a href="#approach">подход</a>
+        <a href="#save">svg</a>
+        <a href="#contact">контакты</a>
+        <a href="https://github.com/elyuzik" target="_blank" rel="noreferrer">github</a>
+      </nav>
+      <p class="mobile-menu__footer pixel-label">el / 2026</p>
+    </div>
+
+    <main id="main">
+      <section class="hero container" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="hero-title">
+            Собираю <br />интерфейсы <br />по пикселям
+          </h1>
+          <p class="hero__lead">Фронтенд, вёрстка и CSS. Каждый пиксель на своём месте.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#works">Смотреть работы</a>
+            <a class="button button--ghost" href="https://github.com/elyuzik" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__frame">
+            <span class="pixel-square hero__square hero__square--a" aria-hidden="true"></span>
+            <span class="pixel-square hero__square hero__square--b" aria-hidden="true"></span>
+            <span class="pixel-square hero__square hero__square--c" aria-hidden="true"></span>
+            <span class="pixel-square hero__square hero__square--d" aria-hidden="true"></span>
+            <span class="pixel-square hero__square hero__square--e" aria-hidden="true"></span>
+            <span class="pixel-square hero__square hero__square--f" aria-hidden="true"></span>
+            <img class="floppy floppy--hero" src="svg/floppy.svg" alt="" width="39" height="39" />
+          </div>
+        </div>
+      </section>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>pixel perfect / html / css / js / save point / pixel perfect / html / css / js / save point /</span>
+          <span>pixel perfect / html / css / js / save point / pixel perfect / html / css / js / save point /</span>
+        </div>
+      </div>
+
+      <section class="section works container" id="works" aria-labelledby="works-title">
+        <div class="section__head">
+          <h2 class="section__title" id="works-title">Работы</h2>
+          <p class="pixel-label section__count">04 проекта</p>
+        </div>
+
+        <div class="works__grid">
+          <article class="work-card" data-reveal>
+            <a class="work-card__link" href="https://elyuzik.github.io/slozhno-sosredotochitsya-fd/" target="_blank" rel="noreferrer">
+              <div class="work-card__media">
+                <img
+                  src="images/works/slozhno.png"
+                  alt="Сложно сосредоточиться: страница проекта"
+                  loading="lazy"
+                  width="1440"
+                  height="900"
+                />
+              </div>
+              <div class="work-card__body">
+                <h3 class="work-card__title">Сложно сосредоточиться</h3>
+                <p class="pixel-label work-card__tags">js / css / страница</p>
+                <span class="pixel-label work-card__index">01</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card" data-reveal>
+            <a class="work-card__link" href="https://elyuzik.github.io/posmotri-v-okno-fd/" target="_blank" rel="noreferrer">
+              <div class="work-card__media">
+                <img
+                  src="images/works/okno.png"
+                  alt="Посмотри в окно: страница проекта"
+                  loading="lazy"
+                  width="1440"
+                  height="900"
+                />
+              </div>
+              <div class="work-card__body">
+                <h3 class="work-card__title">Посмотри в окно</h3>
+                <p class="pixel-label work-card__tags">html / css / формы</p>
+                <span class="pixel-label work-card__index">02</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card" data-reveal>
+            <a class="work-card__link" href="https://elyuzik.github.io/ono-tebe-nado-fd/" target="_blank" rel="noreferrer">
+              <div class="work-card__media">
+                <img
+                  src="images/works/ono.png"
+                  alt="Оно тебе надо: страница аукциона"
+                  loading="lazy"
+                  width="1440"
+                  height="900"
+                />
+              </div>
+              <div class="work-card__body">
+                <h3 class="work-card__title">Оно тебе надо</h3>
+                <p class="pixel-label work-card__tags">html / css / вёрстка</p>
+                <span class="pixel-label work-card__index">03</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card" data-reveal>
+            <a class="work-card__link" href="https://elyuzik.github.io/zakrivayuschiy-teg-f/" target="_blank" rel="noreferrer">
+              <div class="work-card__media">
+                <img
+                  src="images/works/zakrivayuschiy.png"
+                  alt="Закрывающий тег: страница проекта"
+                  loading="lazy"
+                  width="1440"
+                  height="900"
+                />
+              </div>
+              <div class="work-card__body">
+                <h3 class="work-card__title">Закрывающий тег</h3>
+                <p class="pixel-label work-card__tags">html / css / вёрстка</p>
+                <span class="pixel-label work-card__index">04</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="approach" id="approach" aria-labelledby="approach-title">
+        <div class="container approach__grid">
+          <div class="approach__copy">
+            <h2 class="approach__title" id="approach-title">Меньше декора. <br />Больше характера.</h2>
+            <p class="approach__text">
+              Пиксели, сетка и честный код.<br />
+              Без лишних слоёв, случайных градиентов<br />
+              и красивых слов.
+            </p>
+          </div>
+
+          <ul class="tools" aria-label="Инструменты">
+            <li class="tools__item"><span class="pixel-label">html</span></li>
+            <li class="tools__item"><span class="pixel-label">css / scss</span></li>
+            <li class="tools__item"><span class="pixel-label">javascript</span></li>
+            <li class="tools__item"><span class="pixel-label">gulp</span></li>
+            <li class="tools__item"><span class="pixel-label">git</span></li>
+            <li class="tools__item"><span class="pixel-label">figma / figcraft</span></li>
+          </ul>
+
+          <span class="pixel-label approach__index" aria-hidden="true">02</span>
+        </div>
+      </section>
+
+      <section class="section save container" id="save" aria-labelledby="save-title">
+        <div class="save__copy">
+          <h2 class="save__title" id="save-title">Сохранить страницу</h2>
+          <p class="save__text">
+            Дискета: не декор. Нажми, и страница сохранится в localStorage. Повторный клик снимает
+            состояние.
+          </p>
+
+          <div class="save__actions">
+            <button class="button button--primary save__button" type="button" data-save aria-pressed="false">
+              <img class="floppy floppy--button" src="svg/floppy.svg" alt="" width="39" height="39" />
+              <span data-save-label>сохранить</span>
+            </button>
+            <p class="pixel-label save__status" data-save-status>не сохранено</p>
+          </div>
+        </div>
+
+        <div class="save__art">
+          <button class="save__frame" type="button" data-save aria-pressed="false" aria-label="Сохранить страницу">
+            <img class="floppy floppy--large" src="svg/floppy.svg" alt="" width="39" height="39" />
+          </button>
+          <p class="pixel-label save__caption">floppy.svg / 39×39</p>
+        </div>
+      </section>
+
+      <section class="contact container" id="contact" aria-labelledby="contact-title">
+        <h2 class="contact__title" id="contact-title">Давай сделаем <br />что-то по пикселям.</h2>
+        <a class="contact__link" href="https://github.com/elyuzik" target="_blank" rel="noreferrer">
+          github.com/elyuzik
+        </a>
+        <p class="pixel-label contact__note">открыт к практике и интересным задачам</p>
+        <span class="contact__el" aria-hidden="true">el</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="pixel-label">el © 2026</p>
+        <p class="pixel-label site-footer__made">сделано вручную</p>
+        <a class="pixel-label" href="#top">наверх</a>
+      </div>
+    </footer>
+
+    <script src="js/theme.js" defer></script>
+    <script src="js/nav.js" defer></script>
+    <script src="js/reveal.js" defer></script>
+    <script src="js/floppy.js" defer></script>
+  </body>
+</html>

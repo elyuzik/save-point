@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+  <symbol id="floppy-icon" viewBox="0 0 39 39">
+    <path fill="currentColor" d="M0 0h3v3H0ZM0 3h3v3H0ZM0 6h3v3H0ZM0 9h3v3H0ZM0 12h3v3H0ZM0 15h3v3H0ZM0 18h3v3H0ZM0 21h3v3H0ZM0 24h3v3H0ZM0 27h3v3H0ZM0 30h3v3H0ZM0 33h3v3H0ZM0 36h3v3H0ZM33 0v3h-3V0ZM30 0v3h-3V0ZM27 0v3h-3V0ZM24 0v3h-3V0ZM21 0v3h-3V0ZM18 0v3h-3V0ZM15 0v3h-3V0ZM12 0v3H9V0ZM9 0v3H6V0ZM6 0v3H3V0ZM36 3v3h-3V3ZM9 6v3H6V6ZM9 3v3H6V3ZM9 9v3H6V9ZM30 6v3h-3V6ZM30 3v3h-3V3ZM30 9v3h-3V9ZM24 6v3h-3V6ZM24 3v3h-3V3ZM24 9v3h-3V9ZM30 12v3h-3v-3ZM27 12v3h-3v-3ZM24 12v3h-3v-3ZM21 12v3h-3v-3ZM18 12v3h-3v-3ZM15 12v3h-3v-3ZM12 12v3H9v-3ZM9 12v3H6v-3ZM33 21v3h-3v-3ZM30 21v3h-3v-3ZM27 21v3h-3v-3ZM24 21v3h-3v-3ZM21 21v3h-3v-3ZM18 21v3h-3v-3ZM15 21v3h-3v-3ZM12 21v3H9v-3ZM9 21v3H6v-3ZM33 24v3h-3v-3ZM9 24v3H6v-3ZM33 27v3h-3v-3ZM9 27v3H6v-3ZM33 30v3h-3v-3ZM9 30v3H6v-3ZM9 33v3H6v-3ZM33 33v3h-3v-3ZM36 36v3h-3v-3ZM33 36v3h-3v-3ZM30 36v3h-3v-3ZM27 36v3h-3v-3ZM24 36v3h-3v-3ZM21 36v3h-3v-3ZM18 36v3h-3v-3ZM15 36v3h-3v-3ZM12 36v3H9v-3ZM9 36v3H6v-3ZM6 36v3H3v-3ZM39 39h-3v-3h3ZM39 36h-3v-3h3ZM39 33h-3v-3h3ZM39 30h-3v-3h3ZM39 27h-3v-3h3ZM39 24h-3v-3h3ZM39 21h-3v-3h3ZM39 18h-3v-3h3ZM39 15h-3v-3h3ZM39 12h-3V9h3ZM39 9h-3V6h3Z" />
+  </symbol>
+  <symbol id="icon-arrow" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M2 7h8V3l4 5-4 5V9H2z" />
+  </symbol>
+  <symbol id="icon-plus" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M6 2h4v4h4v4h-4v4H6V10H2V6h4z" />
+  </symbol>
+  <symbol id="icon-check" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M2 8h3v3h2V8h2V5h3v3h-2v3H9v3H6v-3H3V9H2z" />
+  </symbol>
+  <symbol id="icon-cross" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M3 3h3v3h4V3h3v3h-3v4h3v3h-3v-3H7v3H3v-3h3V6H3z" />
+  </symbol>
+</svg>
